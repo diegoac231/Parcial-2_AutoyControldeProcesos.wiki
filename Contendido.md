@@ -118,10 +118,6 @@ El sistema de automatización cumple con los requisitos establecidos, proporcion
 
 ## Referencias
 
-1. Documentación oficial de **CODESYS**.
-2. **IEC 61131-3** - Programación de PLCs.
-3. **ISA-101** - Interfaces HMI.
-4. Manual de usuario de **OpenPLC**.
 
 
 
@@ -407,7 +403,3 @@ El sistema de automatización cumple con los requisitos establecidos, proporcion
 
 
 
-
-
-
-Welcome to the Parcial-2_AutoyControldeProcesos wiki!

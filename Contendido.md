@@ -56,11 +56,15 @@ Los principales requisitos del sistema son:
 
 ## Desarrollo e Implementación
 
+###Implementación en CODESYS
+
 ### Diagrama de Actividades
 
-> *[Nota: Insertar diagrama del proceso]*
+![Screenshot 2025-04-01 180003](https://github.com/user-attachments/assets/6fa5fba1-4629-40c3-9916-b3f2d912221b)
 
 ### Variables del Sistema
+
+![Screenshot 2025-04-01 175945](https://github.com/user-attachments/assets/78633ff4-8468-4396-bbb8-6c736375f2ad)
 
 ```plc
 VAR_GLOBAL
@@ -75,15 +79,71 @@ VAR_GLOBAL
 END_VAR
 ```
 
-### Programación LADDER
+Variables del Sistema
+Las variables utilizadas en el sistema están configuradas según el siguiente esquema:
 
-- **Sección 1:** Inicialización (START, STOP, sensores).
-- **Sección 2:** Dispensación de vasos (OUTPUT0, DT1_CV).
-- **Sección 3:** Dispensación de café molido (OUTPUT1, DT2_MV).
-- **Sección 4:** Dispensación de agua caliente (OUTPUT2, DT3_WV).
-- **Sección 5:** Mezclado (OUTPUT3, DT4_MIXER).
-- **Sección 6:** Dispensación de café preparado (OUTPUT4, CTU_1).
-- **Sección 7:** Finalización (OUTPUT5, OUTPUT6).
+Entradas digitales (Inputs):
+
+INPUT0 [Input] BOOL: Botón de inicio (START)
+INPUT1 [Input] BOOL: Sensor de café molido
+INPUT2 [Input] BOOL: Sensor de agua caliente
+INPUT3 [Input] BOOL: Sensor de cantidad de café
+INPUT4 [Input] BOOL: Sensor de cantidad de agua
+INPUT5 [Input] BOOL: Sensor de vaso
+INPUT6 [Input] BOOL: Sensor de cilindro hacia adelante
+
+
+Salidas digitales (Outputs):
+
+OUTPUT0 [Output] BOOL: Válvula de café
+OUTPUT1 [Output] BOOL: Válvula de cantidad de café
+OUTPUT2 [Output] BOOL: Válvula de agua
+OUTPUT3 [Output] BOOL: Mezclador
+OUTPUT4 [Output] BOOL: Solenoide del cilindro
+OUTPUT5 [Output] BOOL: Válvula de café preparado
+OUTPUT6 [Output] BOOL: Dispensador automático de vasos
+
+
+Temporizadores:
+
+DT1_CV, DT2_MV, DT3_WV, DT4_MIXER, DT5_Cup, DT6_Cont, DT7_Dispose, DT8_F: TON
+Tiempos configurados: T#5S (5 segundos) para la mayoría de operaciones, T#6S (6 segundos) para el mezclado
+
+
+Contadores:
+
+CTU_1: CTU (contador ascendente) para registrar la cantidad de cafés dispensados
+CUENTA: WORD para almacenar el valor actual del contador
+PV: WORD para el valor preestablecido del contador
+
+### Programación LADDER
+La programación LADDER del sistema está organizada en las siguientes secciones principales:
+Sección de Inicialización (Rungs 1-3)
+
+Rung 1: Control principal mediante START/STOP, sensores INPUT1 e INPUT2 para activar la secuencia principal
+Rung 2: Timer DT10_CV para el control del dispensador de vasos (OUTPUT0)
+Rung 3: Timer DT1_CV para detección del vaso mediante el sensor INPUT3
+
+Sección de Dispensación de Café Molido (Rungs 4-5)
+
+Rung 4: Timer DT2_MV que controla la apertura de la válvula de café molido (OUTPUT1)
+Rung 5: Timer DT3_WV para dispensación de agua caliente (OUTPUT2)
+
+Sección de Mezclado (Rung 6)
+
+Timer DT4_MIXER que controla el tiempo de funcionamiento del agitador (OUTPUT3)
+
+Sección de Dispensación y Contabilización (Rungs 7-9)
+
+Rung 7: Timer DT5_Cup para controlar el dispensador de vasos (OUTPUT4)
+Rung 8: Timer DT6_Cont para la dispensación del café preparado (OUTPUT5)
+Rung 9: Timer DT7_Dispose para finalizar el ciclo
+
+Sección de Finalización y Conteo (Rungs 10-12)
+
+Rung 10: Timer DT8_F para controlar la secuencia final
+Rung 11: Contador CTU_1 para registrar la cantidad de cafés dispensados
+Rung 12: Enclavamiento de seguridad mediante INPUT1 y verificación de sensores
 
 ### Interfaz HMI
 
@@ -92,6 +152,14 @@ END_VAR
 - **Animaciones:** Movimiento de los elementos del proceso en tiempo real.
 
 ## Validación del Sistema
+
+Validación del Sistema
+Durante las pruebas de simulación se validaron los siguientes aspectos:
+
+Secuencia de operación: Verificación del correcto orden de activación de las salidas
+Tiempos de operación: Confirmación de los tiempos adecuados para cada etapa del proceso
+Contabilización: Comprobación del funcionamiento del contador de cafés dispensados
+Sistema de parada de emergencia: Validación de la respuesta inmediata al comando STOP
 
 ### Pruebas de Simulación
 
@@ -102,6 +170,9 @@ Se realizaron simulaciones en **CODESYS**, validando:
 - **Conteo de vasos:** Funcionalidad del contador CTU_1.
 
 > *[Nota: Insertar capturas de pantalla de las pruebas]*
+
+
+
 
 ## Distribución de Roles y Actividades
 

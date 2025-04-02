@@ -8,7 +8,7 @@
 2. [Diseño del Sistema](#diseño-del-sistema)
    - [Requisitos del Sistema](#requisitos-del-sistema)
    - [Restricciones de Diseño](#restricciones-de-diseño)
-   - [Estándares Aplicados](#estándares-aplicados)
+
 3. [Desarrollo e Implementación](#desarrollo-e-implementación)
    - [Implementación en CODESYS](#implementación-en-CODESYS)
    - [Diagrama de Actividades](#diagrama-de-actividades)
@@ -18,8 +18,8 @@
    - [Implementación en OpenPLC](#implementación-en-OpenPLC)
 4. [Validación del Sistema](#validación-del-sistema)
    - [Pruebas de Simulación](#pruebas-de-simulación)
-5. [Distribución de Roles y Actividades](#distribución-de-roles-y-actividades)
 6. [Prototipado](#prototipado)
+5. [Distribución de Roles y Actividades](#distribución-de-roles-y-actividades)
 7. [Conclusiones](#conclusiones)
 8. [Referencias](#referencias)
 

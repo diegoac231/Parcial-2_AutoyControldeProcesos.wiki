@@ -115,7 +115,6 @@ Las variables utilizadas en el sistema están configuradas según el siguiente e
 
 ![Screenshot 2025-04-01 175945](https://github.com/user-attachments/assets/78633ff4-8468-4396-bbb8-6c736375f2ad)
 
-
 Entradas digitales (Inputs):
 
 ```plaintext
@@ -200,6 +199,11 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 * Rung 10: Timer DT8_F para controlar la secuencia final
 * Rung 11: Contador CTU_1 para registrar la cantidad de cafés dispensados
 * Rung 12: Enclavamiento de seguridad mediante INPUT1 y verificación de sensores
+
+###Código
+
+![image](https://github.com/user-attachments/assets/65e7a46e-c395-4ea7-b4ad-6c922ea3486e)
+
 
 ### Interfaz HMI
 

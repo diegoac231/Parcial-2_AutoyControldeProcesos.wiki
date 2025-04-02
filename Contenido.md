@@ -224,12 +224,6 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 
 ![image](https://github.com/user-attachments/assets/943b9be5-b918-4592-9cd8-1c3f04ccef29)
 
-# Documentación del Sistema de Control para Máquina de Café
-
-## Descripción General del Sistema
-
-Este programa en lógica de escalera (ladder) controla una máquina de café automatizada con un flujo de proceso secuencial. El sistema está dividido en 10 pasos operativos distintos, cada uno manejando una parte específica del proceso de preparación de café, desde la inicialización hasta la finalización.
-
 ## Descripción del Flujo del Proceso
 
 ### Paso 1: Validación de Parámetros para el Proceso

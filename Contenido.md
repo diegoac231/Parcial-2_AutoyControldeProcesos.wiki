@@ -329,7 +329,7 @@ Se realizaron simulaciones en **CODESYS**, validando:
 - **Secuencia de operaciones:** Correcta activación de temporizadores.
 - **Conteo de vasos:** Funcionalidad del contador CTU_1.
 
-> *[Nota: Insertar capturas de pantalla de las pruebas]*
+[![Ver video](![image](https://github.com/user-attachments/assets/6ddc3b49-b1ec-41bd-bc19-0fe1af59b1f3))](https://unisabanaedu-my.sharepoint.com/:v:/r/personal/diegoavco_unisabana_edu_co/Documents/[CODESYSvideo.mp4](https://unisabanaedu-my.sharepoint.com/:v:/r/personal/diegoavco_unisabana_edu_co/Documents/CODESYSvideo.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2ct0NM)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2ct0NM)
 
 ### Implementación en OpenPLC
 
@@ -384,6 +384,11 @@ El código Ladder sigue la lógica de control basada en:
 - Contador con reinicio al llegar a 1000.
 
 ---
+
+### Simulación
+
+[![Ver video](![image](https://github.com/user-attachments/assets/7813616a-6d49-4e67-9bfa-e15923f571f4))](https://unisabanaedu-my.sharepoint.com/:v:/r/personal/diegoavco_unisabana_edu_co/Documents/[OPENPLCVIDEO.mp4](https://unisabanaedu-my.sharepoint.com/:v:/r/personal/diegoavco_unisabana_edu_co/Documents/OPENPLCVIDEO.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=X00gJq)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=X00gJq)
+
 
 ## Prototipado
 <img width="597" alt="image" src="https://github.com/user-attachments/assets/8a481165-e2dd-4035-bbd4-6303d5138fce" />

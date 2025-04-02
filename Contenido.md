@@ -284,7 +284,9 @@ El código Ladder sigue la lógica de control basada en:
 
 ## Prototipado
 <img width="474" alt="image" src="https://github.com/user-attachments/assets/9b033639-40b7-4793-b556-fc0c4072759a" />
-![image](https://github.com/user-attachments/assets/44a74b22-c79a-4b16-a279-0b0d13ca143a)
+
+![image](https://github.com/user-attachments/assets/c5067e9d-3d81-447c-9361-0c07b5379d33)
+
 
 
 ## Reunión 1

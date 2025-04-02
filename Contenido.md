@@ -180,6 +180,8 @@ Se realizaron simulaciones en **CODESYS**, validando:
 
 ## Distribución de Roles y Actividades
 
+Miércoles 25 de marzo al Sabado 1 de Abril:
+
 Felipe Alejandro Mendoza Navarrete y Diego Andres Avila Colmenares
 
 * Programación en CODESYS (LADDER): Implementaron la lógica de control según los requisitos establecidos.
@@ -193,7 +195,7 @@ Felipe Alejandro Mendoza Navarrete y Diego Andres Avila Colmenares
 
 * Documentación técnica preliminar: Registraron el código, variables y diagramas de conexión para facilitar el prototipado.
 
-Lunes 1 al 3 de Abril 
+Lunes 1 al 3 de Abril :
 
 Mauricio Valderrama & Joseph Mantilla
 
@@ -209,7 +211,6 @@ Mauricio Valderrama & Joseph Mantilla
 
 
 
-Miércoles 25 de marzo al Sabado 1 de Abril
 
 ## Conclusiones
 

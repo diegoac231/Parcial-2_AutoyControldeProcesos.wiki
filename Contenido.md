@@ -513,7 +513,37 @@ El sistema de automatización cumple con los requisitos establecidos, proporcion
 ## Referencias
 
 
+## Recursos sobre PLC y Automatización
 
+### PLC Open
+[PLC Open](https://plcopen.org/) - Recursos oficiales sobre estándares de programación PLC y ejemplos de código LADDER.
+
+### CODESYS Store
+[CODESYS Store](https://store.codesys.com/) - Componentes, ejemplos y bibliotecas para desarrollo en CODESYS.
+
+### OpenPLC Project
+[OpenPLC Project](https://www.openplcproject.com/) - Documentación oficial, ejemplos y tutoriales para implementar OpenPLC.
+
+### AutomationDirect Technical Library
+[AutomationDirect Technical Library](https://library.automationdirect.com/) - Tutoriales y guías sobre programación de PLCs y automatización industrial.
+
+### Control.com
+[Control.com](https://control.com/) - Foro técnico con ejemplos y soluciones para problemas de automatización.
+
+### Factory I/O
+[Factory I/O](https://factoryio.com/docs/) - Documentación sobre simulación de entornos industriales, compatible con CODESYS.
+
+### All About Circuits
+[All About Circuits](https://www.allaboutcircuits.com/technical-articles/) - Artículos técnicos sobre control industrial y circuitos.
+
+### GitHub - OpenPLC Examples
+[GitHub - OpenPLC Examples](https://github.com/thiagoralves/OpenPLC_v3) - Repositorio con ejemplos de implementación de OpenPLC.
+
+### Industrial Automation Insider
+[Industrial Automation Insider](https://www.iainsider.co.uk/) - Información actualizada sobre tecnologías de automatización.
+
+### Café & Coffee Machine Technical Hub
+[Café & Coffee Machine Technical Hub](https://coffeemachineprofessionals.com/resources/) - Recursos específicos sobre máquinas de café y sus componentes.
 
 
 

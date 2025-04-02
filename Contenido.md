@@ -150,6 +150,8 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 
 ### Interfaz HMI
 
+![image](https://github.com/user-attachments/assets/5ed4af5e-48e4-4103-bb3a-256fbf4c6532)
+
 - **Panel de Controles:** Botones START/STOP, contador de cafés servidos.
 - **Visualización:** Indicadores de proceso y sensores.
 - **Animaciones:** Movimiento de los elementos del proceso en tiempo real.

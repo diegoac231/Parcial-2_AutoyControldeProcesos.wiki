@@ -55,7 +55,7 @@ Los principales requisitos del sistema son:
 
 ## Desarrollo e Implementación
 
-###Implementación en CODESYS
+### Implementación en CODESYS
 
 ### Diagrama de Actividades
 
@@ -121,28 +121,28 @@ END_VAR
 
 La programación LADDER del sistema está organizada en las siguientes secciones principales:
 
-* Sección de Inicialización (Rungs 1-3)
+1. Sección de Inicialización (Rungs 1-3)
 
 * Rung 1: Control principal mediante START/STOP, sensores INPUT1 e INPUT2 para activar la secuencia principal
 * Rung 2: Timer DT10_CV para el control del dispensador de vasos (OUTPUT0)
 * Rung 3: Timer DT1_CV para detección del vaso mediante el sensor INPUT3
 
-* Sección de Dispensación de Café Molido (Rungs 4-5)
+2.  Sección de Dispensación de Café Molido (Rungs 4-5)
 
 * Rung 4: Timer DT2_MV que controla la apertura de la válvula de café molido (OUTPUT1)
 * Rung 5: Timer DT3_WV para dispensación de agua caliente (OUTPUT2)
 
-* Sección de Mezclado (Rung 6)
+3. Sección de Mezclado (Rung 6)
 
 * Timer DT4_MIXER que controla el tiempo de funcionamiento del agitador (OUTPUT3)
 
-* Sección de Dispensación y Contabilización (Rungs 7-9)
+4. Sección de Dispensación y Contabilización (Rungs 7-9)
 
 * Rung 7: Timer DT5_Cup para controlar el dispensador de vasos (OUTPUT4)
 * Rung 8: Timer DT6_Cont para la dispensación del café preparado (OUTPUT5)
 * Rung 9: Timer DT7_Dispose para finalizar el ciclo
 
-* Sección de Finalización y Conteo (Rungs 10-12)
+5. Sección de Finalización y Conteo (Rungs 10-12)
 
 * Rung 10: Timer DT8_F para controlar la secuencia final
 * Rung 11: Contador CTU_1 para registrar la cantidad de cafés dispensados

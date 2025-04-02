@@ -224,6 +224,90 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 
 ![image](https://github.com/user-attachments/assets/943b9be5-b918-4592-9cd8-1c3f04ccef29)
 
+# Documentación del Sistema de Control para Máquina de Café
+
+## Descripción General del Sistema
+
+Este programa en lógica de escalera (ladder) controla una máquina de café automatizada con un flujo de proceso secuencial. El sistema está dividido en 10 pasos operativos distintos, cada uno manejando una parte específica del proceso de preparación de café, desde la inicialización hasta la finalización.
+
+## Descripción del Flujo del Proceso
+
+### Paso 1: Validación de Parámetros para el Proceso
+- Inicializa el sistema con controles de START y STOP 
+- Acepta dos parámetros de entrada (INPUT1, INPUT2)
+- Conectado a un bloque IR1
+- Múltiples salidas (OUTPUT0-OUTPUT6) para control del sistema
+- Conexión Input5 disponible para parámetros adicionales
+
+### Paso 2: Dispensar Café para Medición
+- Controlado por botón de STOP e IR1
+- Utiliza bloque temporizador DISP_CV con tiempo predefinido
+- Incluye activación de temporizador (PT) e indicadores de tiempo transcurrido (ET)
+- Salida del temporizador conectada a OUTPUT1, IR1, IR2 y señal de inicio
+
+### Paso 3: Medir el Café
+- Controlado por botón de STOP e IR2
+- Utiliza bloque temporizador DPL_CV con tiempo predefinido
+- Conectado a INPUT3, IR3 e IR2 para control de flujo del proceso
+
+### Paso 4: Cerrar Válvula de Café y Abrir Válvula de Agua
+- Controlado por botón de STOP e IR3
+- Utiliza bloque temporizador DTI_WV
+- Conectado a múltiples salidas e Input4
+- Controla IR3, IR4 y salidas adicionales del sistema
+
+### Paso 5: Cerrar Válvula de Agua
+- Controlado por botón de STOP e IR4
+- Utiliza bloque temporizador DTI_WV
+- Conectado a IR4, IR5, Output1 y Output2
+
+### Paso 6: Iniciar Mezclador
+- Controlado por botón de STOP e IR5
+- Utiliza bloque temporizador DT4_1_MIXER con tiempo predefinido de 74ms
+- Conectado a OUTPUT3, IR5, IR6 y entradas adicionales
+
+### Paso 7: Extender Cilindro para Vaso
+- Controlado por botón de STOP e IR6
+- Utiliza bloque temporizador DT5_Cup
+- Controla el mecanismo de extensión del cilindro
+- Conectado a múltiples salidas e IR7
+
+### Paso 8: Contraer Cilindro
+- Controlado por botón de STOP e IR7
+- Utiliza bloque temporizador DT6_Cont con tiempo predefinido de 74ms
+- Conectado a OUTPUT4, IR7 e IR8
+
+### Paso 9: Dispensar Café Listo / Dispensador Automático de Vasos
+- Controlado por botón de STOP e IR8
+- Utiliza bloque temporizador DTI_Dispose
+- Conectado a múltiples salidas para mecanismos de dispensación
+- Maneja INPUT4, IR8, IR9 y entradas adicionales
+
+### Paso 10: Finalizar Proceso
+- Controlado por botón de STOP e IR9
+- Utiliza bloque temporizador DT8_F con tiempo predefinido de 74ms
+- Conectado a OUTPUT4, IR10 y señales de finalización del proceso
+
+### Paso 11: Control CPU
+- Unidad de control final con funcionalidad CTU (Contador Ascendente)
+- Incluye funcionalidad de RESET
+- Conectado al indicador CV (valor actual)
+- Maneja el parámetro QUOTA y controla la operación general del sistema
+
+## Configuración de Temporizadores
+- Todos los temporizadores están configurados a una duración de 74ms según lo indicado por los bloques temporizadores de color naranja
+- Cada temporizador tiene conexiones PT (tiempo predefinido) y ET (tiempo transcurrido) para un control preciso del proceso
+
+## Controles del Sistema
+- El botón de START activa la secuencia del proceso
+- El botón de STOP está disponible en cada paso para detener el proceso si es necesario
+- Múltiples entradas y salidas proporcionan puntos de interfaz para sensores y actuadores
+
+## Notas del Programa
+1. Cada paso se activa secuencialmente basado en la finalización del paso anterior
+2. El programa sigue un flujo lineal claro desde la dispensación de café hasta la entrega del vaso
+3. Los controles de seguridad están integrados en cada paso a través del botón de STOP
+4. El sistema utiliza contadores y temporizadores para asegurar tiempos de operación precisos
 
 
 ### Interfaz HMI

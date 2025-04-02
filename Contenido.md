@@ -178,10 +178,39 @@ Se realizaron simulaciones en **CODESYS**, validando:
 ### Implementación en OpenPLC
 
 
-
 ## Distribución de Roles y Actividades
 
-> *[Nota: Incluir información sobre roles y responsabilidades del equipo]*
+Felipe Alejandro Mendoza Navarrete
+
+* Programación en CODESYS (LADDER): Implementaron la lógica de control según los requisitos establecidos.
+
+* Integración del HMI: Configuraron la interfaz en CODESYS para mostrar en tiempo real los estados del proceso.
+
+* Implementación en OpenPLC: Implementación de la automatización con OpenPLC.
+
+Diego Andres Avila Colmenares
+
+* Pruebas y validación: Ejecutaron pruebas funcionales, identificaron posibles fallos y optimizaron el sistema.
+
+* Documentación técnica preliminar: Registraron el código, variables y diagramas de conexión para facilitar el prototipado.
+
+Lunes 1 al 3 de Abril 
+
+Mauricio Valderrama & Joseph Mantilla
+
+* Validación del diseño físico: Ensamblaron el prototipo final basándose en la programación y pruebas previas.
+
+* Optimización de sensores y actuadores: Ajustaron los componentes para mejorar la precisión del sistema.
+
+* Refinamiento del HMI: Implementaron mejoras en la interfaz para una experiencia más intuitiva.
+
+* Pruebas finales: Ejecutaron simulaciones y pruebas en el prototipo real para verificar el funcionamiento.
+
+* Preparación del video y entrega final: Documentaron el proceso en video y realizaron la entrega en la plataforma correspondiente.
+
+
+
+Miércoles 25 de marzo al Sabado 1 de Abril
 
 ## Conclusiones
 

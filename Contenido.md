@@ -390,8 +390,8 @@ El código Ladder sigue la lógica de control basada en:
 
 <img width="366" alt="image" src="https://github.com/user-attachments/assets/4016a962-2ded-4b85-ae0f-33bd999f3963" />
 
-Para simular la presencia del café y del agua se usara los 2 activadores, una vez ambos están activos, se activaran las respectivas válvulas (debido a limitaciones con tinkercad se usaron leds como su equivalencia) de café y agua, y por ultimo antes de mezclarlo se calcula que la cantidad de café sea la establecida (se muestra con la activación del 3er led), se procede a iniciar el mezclador al prenderse el motor que estará activo por 1 minuto
-se detecta con el sensor  de presencia (por limitaciones se usó uno de luz ambiental como su equivalente) y la mezcla terminada se activa el pistón (representado por el ultimo led) para iniciar servido
+el sistema inicia con el botón de encendido, para simular la presencia del café y del agua se usara los 2 activadores adicionales, una vez ambos están activos, se activaran las respectivas válvulas (debido a limitaciones con tinkercad se usaron leds o otros componentes como sus equivalencias) de café y agua, y por ultimo antes de mezclarlo se calcula que la cantidad de café y agua de forma independiente sea la establecida, se procede a iniciar el mezclador al prenderse el motor que estará activo por 1 minuto
+se detecta con el sensor  de presencia y que la mezcla se encuentre terminada terminada se activa el pistón (representado por el ultimo led) para iniciar servido con la activación del pistón
 
 
 ## Reunión 1

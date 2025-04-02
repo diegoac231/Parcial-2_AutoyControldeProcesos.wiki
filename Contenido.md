@@ -201,8 +201,28 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 * Rung 12: Enclavamiento de seguridad mediante INPUT1 y verificación de sensores
 
 ### Código
+![image](https://github.com/user-attachments/assets/693193f2-88ba-48ea-b7e1-0bc6cd6f5853)
 
-![image](https://github.com/user-attachments/assets/65e7a46e-c395-4ea7-b4ad-6c922ea3486e)
+![image](https://github.com/user-attachments/assets/faa5d25d-a0e2-449c-8bce-5730ff7b1fdf)
+
+![image](https://github.com/user-attachments/assets/3524167e-48fa-4046-b880-8c837dd9c7c9)
+
+![image](https://github.com/user-attachments/assets/cb8a059d-1885-448a-b37b-8e8fb6877bf9)
+
+![image](https://github.com/user-attachments/assets/7dffc7e8-3bde-49d1-8d87-2b08370f347f)
+
+![image](https://github.com/user-attachments/assets/67563199-9967-4729-a83c-01ec59873596)
+
+![image](https://github.com/user-attachments/assets/61a89a6b-5ee5-42d9-8eae-16321c63fc61)
+
+![image](https://github.com/user-attachments/assets/cb552ce2-c44c-4a53-ab22-a4c287af227b)
+
+![image](https://github.com/user-attachments/assets/1fe97bc4-4daf-467e-b91f-bbbad6b3e664)
+
+![image](https://github.com/user-attachments/assets/398597f6-b382-4909-9652-5c19a1c81ca0)
+
+![image](https://github.com/user-attachments/assets/943b9be5-b918-4592-9cd8-1c3f04ccef29)
+
 
 
 ### Interfaz HMI

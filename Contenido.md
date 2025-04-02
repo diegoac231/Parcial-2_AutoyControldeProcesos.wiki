@@ -225,6 +225,54 @@ Se realizaron simulaciones en **CODESYS**, validando:
 
 ### Implementación en OpenPLC
 
+El sistema de automatización de la máquina de café fue implementado en OpenPLC utilizando el lenguaje Ladder. La lógica de control está basada en sensores para detectar la presencia de insumos y relés para activar los actuadores necesarios. Se emplearon dos temporizadores para la mezcla del café y el llenado del vaso, así como un contador que registra la cantidad de cafés dispensados, con un límite de 1000 antes de reiniciarse.
+### Variables del Sistema en OpenPLC
+
+#### Entradas Digitales (Inputs)
+```plaintext
+Start (BOOL): Botón de inicio del proceso.
+Stop (BOOL): Botón de parada de emergencia.
+Input1 (BOOL): Sensor de café molido.
+Input2 (BOOL): Sensor de agua caliente.
+Input3 (BOOL): Sensor de cantidad de café.
+Input4 (BOOL): Sensor de cantidad de agua.
+Input5 (BOOL): Sensor de vaso.
+Input6 (BOOL): Sensor de cilindro hacia adelante.
+```
+
+#### Salidas Digitales (Outputs)
+```plaintext
+Output0 (BOOL): Válvula de café.
+Output1 (BOOL): Válvula de cantidad de café.
+Output2 (BOOL): Válvula de agua.
+Output3 (BOOL): Mezclador.
+Output4 (BOOL): Solenoide del cilindro.
+Output5 (BOOL): Válvula de café preparado.
+Output6 (BOOL): Dispensador automático de vasos.
+```
+
+#### Temporizadores (Timers)
+```plaintext
+Retardo1 (TIME, T#60000ms): Controla el tiempo de mezcla del café.
+Retardo2 (TIME, T#20000ms): Controla el tiempo de llenado del vaso.
+```
+
+#### Contadores (Counters)
+```plaintext
+CTU0 (CTU): Contador de cafés dispensados.
+Cuenta (INT): Almacena el número de cafés servidos.
+Reset (BOOL): Resetea el contador a cero cuando llega a 1000.
+```
+
+
+El código Ladder sigue la lógica de control basada en:
+- Control de inicio y parada.
+- Secuencia automática sin necesidad de intervención adicional.
+- Uso de temporizadores para mezcla y llenado.
+- Contador con reinicio al llegar a 1000.
+
+---
+
 
 ## Reunión 1
 

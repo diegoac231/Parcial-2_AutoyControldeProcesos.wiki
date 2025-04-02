@@ -47,7 +47,7 @@ Los principales requisitos del sistema son:
 
 ### Restricciones de Diseño
 
-# Requisitos del Sistema de Automatización para Máquina de Café (ISO/IEC/IEEE 29148:2018)
+### Requisitos del Sistema de Automatización para Máquina de Café (ISO/IEC/IEEE 29148:2018)
 
 ## Requisitos Funcionales
 

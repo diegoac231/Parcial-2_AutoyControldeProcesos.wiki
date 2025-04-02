@@ -180,7 +180,7 @@ Se realizaron simulaciones en **CODESYS**, validando:
 
 ## Distribución de Roles y Actividades
 
-Felipe Alejandro Mendoza Navarrete
+Felipe Alejandro Mendoza Navarrete y Diego Andres Avila Colmenares
 
 * Programación en CODESYS (LADDER): Implementaron la lógica de control según los requisitos establecidos.
 
@@ -188,7 +188,6 @@ Felipe Alejandro Mendoza Navarrete
 
 * Implementación en OpenPLC: Implementación de la automatización con OpenPLC.
 
-Diego Andres Avila Colmenares
 
 * Pruebas y validación: Ejecutaron pruebas funcionales, identificaron posibles fallos y optimizaron el sistema.
 

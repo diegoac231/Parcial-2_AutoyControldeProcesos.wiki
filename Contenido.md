@@ -258,6 +258,10 @@ Se realizaron simulaciones en **CODESYS**, validando:
 El sistema de automatización de la máquina de café fue implementado en OpenPLC utilizando el lenguaje Ladder. La lógica de control está basada en sensores para detectar la presencia de insumos y relés para activar los actuadores necesarios. Se emplearon dos temporizadores para la mezcla del café y el llenado del vaso, así como un contador que registra la cantidad de cafés dispensados, con un límite de 1000 antes de reiniciarse.
 ### Variables del Sistema en OpenPLC. Se siguio utilizando las variables de la implmentación de CODESYS
 
+#### Código
+
+![image](https://github.com/user-attachments/assets/eadefe1d-fc1e-46d3-befc-33a5323a3f5e)
+
 #### Entradas Digitales (Inputs)
 ```plaintext
 Start (BOOL): Botón de inicio del proceso.

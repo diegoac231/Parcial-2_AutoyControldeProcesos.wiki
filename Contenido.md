@@ -47,14 +47,59 @@ Los principales requisitos del sistema son:
 
 ### Restricciones de Diseño
 
-- **Tiempo:** Tiempos de cada etapa deben ser parametrizables.
-- **Seguridad:** Parada inmediata al presionar STOP.
-- **Interfaz:** Debe ser intuitiva y fácil de usar para operadores sin conocimientos técnicos avanzados.
+# Requisitos del Sistema de Automatización para Máquina de Café (ISO/IEC/IEEE 29148:2018)
 
-### Estándares Aplicados
+## Requisitos Funcionales
 
-- **IEC 61131-3:** Programación de PLCs en lenguaje LADDER.
-- **ISA-101:** Estándares para interfaces HMI.
+| ID | Descripción | Prioridad | Viabilidad Técnica | Impacto |
+|----|-------------|-----------|-------------------|---------|
+| RF-01 | Control del proceso de dispensación | Alta | Alta | Alto - Funcionalidad central del sistema |
+| RF-01.1 | El sistema DEBE controlar la dispensación de café molido mediante una válvula controlada. | Alta | Alta - Tecnología estándar en automatización | Alto - Componente crítico del proceso |
+| RF-01.2 | El sistema DEBE controlar la dispensación de agua caliente mediante una válvula controlada. | Alta | Alta - Tecnología estándar en automatización | Alto - Componente crítico del proceso |
+| RF-01.3 | El sistema DEBE activar de forma temporizada el agitador para realizar la mezcla. | Alta | Alta - Implementable con temporizadores estándar | Alto - Necesario para la calidad del producto |
+| RF-01.4 | El sistema DEBE controlar la dispensación del café preparado al vaso. | Alta | Alta - Tecnología estándar en automatización | Alto - Componente crítico del proceso |
+| RF-01.5 | El sistema DEBE controlar la dispensación automática de vasos. | Alta | Media - Requiere mecanismo específico | Alto - Diferenciador de la nueva versión automatizada |
+| RF-02 | Control de operación | Alta | Alta | Alto - Operación básica del sistema |
+| RF-02.1 | El sistema DEBE proporcionar un botón de START para iniciar el proceso. | Alta | Alta - Implementación sencilla | Alto - Interacción básica con el usuario |
+| RF-02.2 | El sistema DEBE proporcionar un botón de STOP para detener inmediatamente el proceso. | Alta | Alta - Implementación sencilla | Alto - Crítico para seguridad |
+| RF-02.3 | El sistema DEBE incluir un sistema de parada de emergencia para detener todas las operaciones. | Alta | Alta - Componente estándar de seguridad | Alto - Cumplimiento de normativas de seguridad |
+| RF-02.4 | El sistema DEBE incluir indicadores luminosos que muestren el estado del proceso. | Media | Alta - Componentes de bajo costo | Medio - Mejora la experiencia del operador |
+| RF-03 | Contabilización | Media | Alta | Medio - Función administrativa |
+| RF-03.1 | El sistema DEBE contabilizar automáticamente el número de vasos de café de 6 oz dispensados diariamente. | Media | Alta - Implementable con contador estándar | Medio - Permite monitoreo de producción |
+| RF-03.2 | El sistema DEBE almacenar y mostrar este conteo para su consulta. | Media | Alta - Implementable en HMI | Medio - Facilita control de inventario |
+| RF-04 | Interfaz HMI | Alta | Alta | Alto - Principal punto de interacción del usuario |
+| RF-04.1 | El sistema DEBE visualizar en tiempo real el estado de cada etapa del proceso. | Alta | Alta - Funcionalidad básica de CODESYS | Alto - Facilita supervisión del proceso |
+| RF-04.2 | El sistema DEBE mostrar animaciones que representen la dinámica del proceso. | Media | Media - Requiere diseño gráfico | Medio - Mejora comprensión del proceso |
+| RF-04.3 | El sistema DEBE presentar indicadores del estado de sensores y actuadores. | Alta | Alta - Funcionalidad básica de CODESYS | Alto - Facilita diagnóstico y mantenimiento |
+| RF-04.4 | El sistema DEBE permitir al operador iniciar y detener el proceso desde la interfaz. | Alta | Alta - Funcionalidad básica de CODESYS | Alto - Operación básica del sistema |
+| RF-04.5 | El sistema DEBE mostrar el contador de vasos dispensados. | Media | Alta - Implementación sencilla | Medio - Información administrativa |
+
+## Requisitos No Funcionales
+
+| ID | Descripción | Prioridad | Viabilidad Técnica | Impacto |
+|----|-------------|-----------|-------------------|---------|
+| RNF-01 | Tiempos de operación | Alta | Alta | Alto - Afecta calidad del producto |
+| RNF-01.1 | Los tiempos de cada etapa del proceso DEBEN ser parametrizables. | Alta | Alta - Característica estándar en PLCs | Alto - Facilita ajustes y calibración |
+| RNF-01.2 | El tiempo de mezclado DEBE ser configurable y establecido inicialmente en 6 segundos. | Alta | Alta - Implementable con temporizadores | Alto - Afecta calidad del producto final |
+| RNF-01.3 | El tiempo para las demás operaciones DEBE ser configurable y establecido inicialmente en 5 segundos. | Alta | Alta - Implementable con temporizadores | Alto - Optimiza el proceso productivo |
+| RNF-02 | Seguridad | Alta | Alta | Alto - Protección del sistema y operarios |
+| RNF-02.1 | El sistema DEBE detener inmediatamente todas las operaciones cuando se presione el botón STOP. | Alta | Alta - Implementación estándar en seguridad | Alto - Cumplimiento normativo de seguridad |
+| RNF-02.2 | El sistema DEBE incorporar enclavamientos de seguridad para verificar el estado de los sensores antes de activar actuadores. | Alta | Alta - Práctica común en automatización | Alto - Previene daños en equipos |
+| RNF-02.3 | El sistema DEBE indicar mediante señales visuales cualquier anomalía en el proceso. | Media | Alta - Implementación sencilla | Medio - Facilita diagnóstico rápido |
+| RNF-03 | Usabilidad | Media | Media | Medio - Afecta adopción por usuarios |
+| RNF-03.1 | La interfaz HMI DEBE ser intuitiva y fácil de usar para operadores sin conocimientos técnicos avanzados. | Media | Media - Requiere diseño centrado en usuario | Alto - Facilita adopción y reduce errores |
+| RNF-03.2 | Los controles DEBEN estar claramente etiquetados y ser accesibles. | Media | Alta - Implementación sencilla | Medio - Mejora experiencia de usuario |
+| RNF-03.3 | Las animaciones DEBEN representar visualmente el proceso real para facilitar la comprensión del operador. | Media | Media - Requiere diseño gráfico específico | Medio - Mejora comprensión del sistema |
+| RNF-04 | Conformidad con estándares | Alta | Alta | Alto - Cumplimiento normativo |
+| RNF-04.1 | La programación del PLC DEBE cumplir con el estándar IEC 61131-3 para programación en lenguaje LADDER. | Alta | Alta - Estándar soportado por las herramientas | Alto - Asegura compatibilidad y mantenibilidad |
+| RNF-04.2 | El diseño de la interfaz HMI DEBE cumplir con los estándares ISA-101. | Media | Media - Requiere conocimiento específico | Medio - Mejora calidad de interfaz |
+| RNF-05 | Implementación | Alta | Alta | Alto - Viabilidad general del proyecto |
+| RNF-05.1 | El sistema DEBE ser implementado utilizando CODESYS para el desarrollo de la interfaz HMI y la programación LADDER. | Alta | Alta - Herramienta disponible y documentada | Alto - Plataforma base del desarrollo |
+| RNF-05.2 | El prototipo físico DEBE utilizar plataformas compatibles con OpenPLC para la lectura de sensores reales y el control de actuadores reales. | Alta | Media - Requiere hardware específico | Alto - Necesario para validación real |
+| RNF-05.3 | El sistema DEBE seguir una aproximación de proceso controlado por tiempo en CODESYS y una aproximación de proceso controlado por sensores en OpenPLC. | Alta | Alta - Metodologías estándar | Alto - Define arquitectura del sistema |
+| RNF-06 | Mantenibilidad | Media | Alta | Medio - Afecta ciclo de vida del sistema |
+| RNF-06.1 | El código DEBE estar documentado para facilitar su mantenimiento y modificaciones futuras. | Media | Alta - Práctica estándar de desarrollo | Alto - Facilita soporte a largo plazo |
+| RNF-06.2 | Las variables del sistema DEBEN estar claramente identificadas con nombres descriptivos y atributos definidos. | Media | Alta - Práctica estándar de desarrollo | Medio - Mejora mantenibilidad del código |
 
 ## Desarrollo e Implementación
 

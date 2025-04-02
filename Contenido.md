@@ -181,40 +181,113 @@ Se realizaron simulaciones en **CODESYS**, validando:
 ### Implementación en OpenPLC
 
 
+## Reunión 1
+
+**Fecha:** 26 de marzo de 2025  
+**Hora:** 10:00 a.m. - 11:30 a.m.  
+**Objetivo:** Definir roles y asignar actividades iniciales.  
+**Asistentes:**  
+- Mauricio Valderrama  
+- Felipe Mendoza  
+- Joseph Mantilla  
+- Diego Ávila  
+
+### Actividades realizadas
+
+#### Asignación de roles
+- **Diego Ávila:** Desarrollo y programación del sistema.  
+- **Felipe Mendoza:** Implementación del sistema y pruebas.  
+- **Joseph Mantilla:** Prototipado y documentación visual.  
+- **Mauricio Valderrama:** Prototipado y revisión de interfaz.  
+
+- Definición del cronograma de trabajo.  
+- Identificación de herramientas necesarias para el desarrollo.  
+
+### Resultados
+- Roles y responsabilidades definidos.  
+- Plan de trabajo establecido.  
+
+---
+
+## Reunión 2
+
+**Fecha:** 29 de marzo de 2025  
+**Hora:** 10:00 a.m. - 12:00 p.m.  
+**Objetivo:** Revisión de avances en el desarrollo y prototipado.  
+**Asistentes:**  
+- Mauricio Valderrama  
+- Felipe Mendoza  
+- Joseph Mantilla  
+- Diego Ávila  
+
+### Actividades realizadas
+
+#### Desarrollo y programación
+- Diego Ávila reporta avances en la arquitectura del software.  
+- Felipe Mendoza realiza pruebas iniciales y depuración de errores.  
+
+#### Prototipado
+- Joseph Mantilla diseña primeras versiones del interfaz visual.  
+- Mauricio Valderrama revisa el diseño y su compatibilidad con la implementación.  
+
+### Resultados
+- Desarrollo del sistema en un **60%**.  
+- Primer prototipo de interfaz visual.  
+
+---
+
+## Reunión 3
+
+**Fecha:** 2 de abril de 2025  
+**Hora:** 10:00 a.m. - 11:30 a.m.  
+**Objetivo:** Finalizar documentación y realizar ajustes finales.  
+**Asistentes:**  
+- Mauricio Valderrama  
+- Felipe Mendoza  
+- Joseph Mantilla  
+- Diego Ávila  
+
+### Actividades realizadas
+
+#### Implementación
+- Felipe Mendoza finaliza pruebas y correcciones.  
+- Diego Ávila revisa el código y documenta cambios finales.  
+
+#### Prototipado y revisión
+- Joseph Mantilla ajusta diseños visuales según feedback.  
+- Mauricio Valderrama realiza prueba final del prototipo.  
+
+#### Documentación
+- Integración de reportes y evidencia del trabajo realizado.  
+
+### Resultados
+- Implementación completada y validada.  
+- Documentación estructurada y lista para entrega.  
+- Se establecen próximos pasos para mantenimiento y mejoras futuras.  
+
+---
+
 ## Distribución de Roles y Actividades
 
-Miércoles 25 de marzo al Sabado 1 de Abril:
+### Miércoles 25 de marzo al Sábado 1 de abril
 
-Felipe Alejandro Mendoza Navarrete y Diego Andres Avila Colmenares
+**Felipe Alejandro Mendoza Navarrete y Diego Andrés Ávila Colmenares**
 
-* Programación en CODESYS (LADDER): Implementaron la lógica de control según los requisitos establecidos.
+- **Programación en CODESYS (LADDER):** Implementaron la lógica de control según los requisitos establecidos.  
+- **Integración del HMI:** Configuraron la interfaz en CODESYS para mostrar en tiempo real los estados del proceso.  
+- **Implementación en OpenPLC:** Implementación de la automatización con OpenPLC.  
+- **Pruebas y validación:** Ejecutaron pruebas funcionales, identificaron posibles fallos y optimizaron el sistema.  
+- **Documentación técnica preliminar:** Registraron el código, variables y diagramas de conexión para facilitar el prototipado.  
 
-* Integración del HMI: Configuraron la interfaz en CODESYS para mostrar en tiempo real los estados del proceso.
+### Lunes 1 al Miércoles 3 de abril
 
-* Implementación en OpenPLC: Implementación de la automatización con OpenPLC.
+**Mauricio Valderrama & Joseph Mantilla**
 
-
-* Pruebas y validación: Ejecutaron pruebas funcionales, identificaron posibles fallos y optimizaron el sistema.
-
-* Documentación técnica preliminar: Registraron el código, variables y diagramas de conexión para facilitar el prototipado.
-
-## Prototipado
-
-Lunes 1 al 3 de Abril :
-
-Mauricio Valderrama & Joseph Mantilla
-
-* Validación del diseño físico: Ensamblaron el prototipo final basándose en la programación y pruebas previas.
-
-* Optimización de sensores y actuadores: Ajustaron los componentes para mejorar la precisión del sistema.
-
-* Refinamiento del HMI: Implementaron mejoras en la interfaz para una experiencia más intuitiva.
-
-* Pruebas finales: Ejecutaron simulaciones y pruebas en el prototipo real para verificar el funcionamiento.
-
-* Preparación del video y entrega final: Documentaron el proceso en video y realizaron la entrega en la plataforma correspondiente.
-
-
+- **Validación del diseño físico:** Ensamblaron el prototipo final basándose en la programación y pruebas previas.  
+- **Optimización de sensores y actuadores:** Ajustaron los componentes para mejorar la precisión del sistema.  
+- **Refinamiento del HMI:** Implementaron mejoras en la interfaz para una experiencia más intuitiva.  
+- **Pruebas finales:** Ejecutaron simulaciones y pruebas en el prototipo real para verificar el funcionamiento.  
+- **Preparación del video y entrega final:** Documentaron el proceso en video y realizaron la entrega en la plataforma correspondiente.  
 
 
 ## Conclusiones

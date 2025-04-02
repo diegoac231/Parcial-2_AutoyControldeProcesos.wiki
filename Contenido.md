@@ -19,8 +19,9 @@
 4. [Validación del Sistema](#validación-del-sistema)
    - [Pruebas de Simulación](#pruebas-de-simulación)
 5. [Distribución de Roles y Actividades](#distribución-de-roles-y-actividades)
-6. [Conclusiones](#conclusiones)
-7. [Referencias](#referencias)
+6. [Prototipado](#prototipado)
+7. [Conclusiones](#conclusiones)
+8. [Referencias](#referencias)
 
 ## Introducción y Objetivos
 
@@ -196,6 +197,8 @@ Felipe Alejandro Mendoza Navarrete y Diego Andres Avila Colmenares
 * Pruebas y validación: Ejecutaron pruebas funcionales, identificaron posibles fallos y optimizaron el sistema.
 
 * Documentación técnica preliminar: Registraron el código, variables y diagramas de conexión para facilitar el prototipado.
+
+## Prototipado
 
 Lunes 1 al 3 de Abril :
 

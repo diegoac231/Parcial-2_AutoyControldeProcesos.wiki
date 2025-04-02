@@ -215,11 +215,12 @@ La programación LADDER del sistema está organizada en las siguientes secciones
 
 ![image](https://github.com/user-attachments/assets/61a89a6b-5ee5-42d9-8eae-16321c63fc61)
 
-![image](https://github.com/user-attachments/assets/cb552ce2-c44c-4a53-ab22-a4c287af227b)
 
 ![image](https://github.com/user-attachments/assets/1fe97bc4-4daf-467e-b91f-bbbad6b3e664)
 
 ![image](https://github.com/user-attachments/assets/398597f6-b382-4909-9652-5c19a1c81ca0)
+
+![image](https://github.com/user-attachments/assets/9fc90dbe-678d-4d70-9612-d8f7840b77ce)
 
 ![image](https://github.com/user-attachments/assets/943b9be5-b918-4592-9cd8-1c3f04ccef29)
 

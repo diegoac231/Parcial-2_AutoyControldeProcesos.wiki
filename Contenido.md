@@ -118,37 +118,42 @@ Las variables utilizadas en el sistema están configuradas según el siguiente e
 
 Entradas digitales (Inputs):
 
-* INPUT0 [Input] BOOL: Botón de inicio (START)
-* INPUT1 [Input] BOOL: Sensor de café molido
-* INPUT2 [Input] BOOL: Sensor de agua caliente
-* INPUT3 [Input] BOOL: Sensor de cantidad de café
-* INPUT4 [Input] BOOL: Sensor de cantidad de agua
-* INPUT5 [Input] BOOL: Sensor de vaso
-* INPUT6 [Input] BOOL: Sensor de cilindro hacia adelante
-
+```plaintext
+INPUT0 [Input] BOOL: Botón de inicio (START)
+INPUT1 [Input] BOOL: Sensor de café molido
+INPUT2 [Input] BOOL: Sensor de agua caliente
+INPUT3 [Input] BOOL: Sensor de cantidad de café
+INPUT4 [Input] BOOL: Sensor de cantidad de agua
+INPUT5 [Input] BOOL: Sensor de vaso
+INPUT6 [Input] BOOL: Sensor de cilindro hacia adelante
+```
 
 Salidas digitales (Outputs):
 
-* OUTPUT0 [Output] BOOL: Válvula de café
-* OUTPUT1 [Output] BOOL: Válvula de cantidad de café
-* OUTPUT2 [Output] BOOL: Válvula de agua
-* OUTPUT3 [Output] BOOL: Mezclador
-* OUTPUT4 [Output] BOOL: Solenoide del cilindro
-* OUTPUT5 [Output] BOOL: Válvula de café preparado
-* OUTPUT6 [Output] BOOL: Dispensador automático de vasos
-
+```plaintext
+OUTPUT0 [Output] BOOL: Válvula de café
+OUTPUT1 [Output] BOOL: Válvula de cantidad de café
+OUTPUT2 [Output] BOOL: Válvula de agua
+OUTPUT3 [Output] BOOL: Mezclador
+OUTPUT4 [Output] BOOL: Solenoide del cilindro
+OUTPUT5 [Output] BOOL: Válvula de café preparado
+OUTPUT6 [Output] BOOL: Dispensador automático de vasos
+```
 
 Temporizadores:
 
-* DT1_CV, DT2_MV, DT3_WV, DT4_MIXER, DT5_Cup, DT6_Cont, DT7_Dispose, DT8_F: TON
-* Tiempos configurados: T#5S (5 segundos) para la mayoría de operaciones, T#6S (6 segundos) para el mezclado
-
+```
+DT1_CV, DT2_MV, DT3_WV, DT4_MIXER, DT5_Cup, DT6_Cont, DT7_Dispose, DT8_F: TON
+Tiempos configurados: T#5S (5 segundos) para la mayoría de operaciones, T#6S (6 segundos) para el mezclado
+```
 
 Contadores:
 
-* CTU_1: CTU (contador ascendente) para registrar la cantidad de cafés dispensados
-* CUENTA: WORD para almacenar el valor actual del contador
-* PV: WORD para el valor preestablecido del contador
+```
+CTU_1: CTU (contador ascendente) para registrar la cantidad de cafés dispensados
+CUENTA: WORD para almacenar el valor actual del contador
+PV: WORD para el valor preestablecido del contador
+```
 
 ### Código 
 
